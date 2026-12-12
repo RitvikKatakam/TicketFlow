@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.env
+**/.env
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.vite/
+coverage/
+npm-debug.log*
